@@ -1,8 +1,10 @@
 # Watermark
 
+[![ci](https://github.com/kashishchaudhari/watermark-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/kashishchaudhari/watermark-pipeline/actions/workflows/ci.yml)
+
 **An event-time streaming pipeline for cross-region payment analytics.** It keeps revenue and acquisition metrics correct when events arrive late, out of order, duplicated or malformed, and it keeps PII inside its home region while doing so.
 
-**Live demo:** `https://vercel.com/kc-7c02/watermark-pipeline/5ZEbgDTXkq9JcG6cdj1zXhQvhXRN.vercel.app`  ·  **API:** `/api/run`  ·  **Tests:** `npm test` (39 passing)
+**Live demo:** [watermark-pipeline.vercel.app](https://watermark-pipeline.vercel.app) &nbsp;·&nbsp; **API:** [/api/run](https://watermark-pipeline.vercel.app/api/run) &nbsp;·&nbsp; **Tests:** `npm test` (39 passing)
 
 !\[Dashboard](docs/screenshot.png)
 
